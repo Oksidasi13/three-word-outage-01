@@ -1,5 +1,8 @@
 # Three-Word Outage Alert
 
+Bounty: [make.fun](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+
+
 ![make.fun](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318.svg)
 ![rank](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/Oksidasi13/three-word-outage-01/rank.svg)
 ![reward](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/Oksidasi13/three-word-outage-01/reward.svg)
